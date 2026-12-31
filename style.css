@@ -151,3 +151,19 @@ body {
   padding: 25px;
   margin-top: 30px;
 }
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 0 0 4px #edbb00, 0 16px 30px rgba(0, 0, 0, 0.35);
+}
+.menu a:not(.logo-link) {
+  display: inline-block;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.menu a:not(.logo-link):hover {
+  transform: scale(1.1);
+}
